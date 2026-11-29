@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_from_date": "2026-11-29",
+  "sources": [
+    {
+      "id": "education-agent-skills",
+      "repository": "https://github.com/GarethManning/education-agent-skills",
+      "commit": "135d6275e7db0657d70b147f46d3191c5430677d",
+      "license": "CC-BY-SA-4.0",
+      "included_paths": ["skills/**", "LICENSE", "README.md", "CHANGELOG.md"]
+    },
+    {
+      "id": "agency-agents",
+      "repository": "https://github.com/msitarzewski/agency-agents",
+      "commit": "8ae6164602c95ca78828b148b9052460ee426885",
+      "license": "MIT",
+      "included_paths": ["agent role categories", "examples", "LICENSE", "README.md", "divisions.json"]
+    },
+    {
+      "id": "anthropic-skills",
+      "repository": "https://github.com/anthropics/skills",
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "license": "per-skill; 18 folders with Apache-2.0 LICENSE.txt included",
+      "included_paths": ["skills/<each individually licensed folder>/**", "README.md", "THIRD_PARTY_NOTICES.md"],
+      "excluded_paths": ["skills/doc-coauthoring/**", "template/**"],
+      "exclusion_reason": "No per-folder redistribution licence was present in the source checkout; see EXCLUDED_UNLICENSED.md."
+    },
+    {
+      "id": "superpowers",
+      "repository": "https://github.com/obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "included_paths": ["skills/**", "LICENSE", "README.md"]
+    },
+    {
+      "id": "rea",
+      "repository": "https://github.com/morluto/rea",
+      "commit": "4dafa3a58e0b7d023798bc669142be0b3f259b43",
+      "license": "MIT",
+      "included_paths": [".agents/skills/**", "LICENSE", "README.md", "THIRD_PARTY_NOTICES.md", "DISCLAIMER.md"]
+    },
+    {
+      "id": "mattpocock-skills",
+      "repository": "https://github.com/mattpocock/skills",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "license": "MIT",
+      "included_paths": ["skills/**", "LICENSE", "README.md"]
+    },
+    {
+      "id": "ponytail",
+      "repository": "https://github.com/dietrichgebert/ponytail",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "license": "MIT",
+      "included_paths": ["skills/**", "LICENSE", "README.md"]
+    }
+  ]
+}
