@@ -38,6 +38,7 @@ The initial source import was completed from the pinned revisions recorded in [`
 - [x] Add repository-level agent-use guidance that tells an agent how to route and protects against persona impersonation/tool overclaims.
 - [x] Add an iterative understand/act/check/correct loop and a guarded, user-approved skill-growth process.
 - [x] Add a project Constitution with a versioned amendment path and a Skill Creator workflow beneath it.
+- [x] Add an ASD-STE100-inspired clarity default with creative, conversational, multilingual, and compliance-verification boundaries.
 - [x] Add catalog tests and manual agent-behavior acceptance scenarios.
 - [ ] Run the scenarios on an actual skill-enabled host and produce host-specific install/export adapters.
 
