@@ -10,6 +10,12 @@ The linked public sources are vendored in [`sources/upstream/`](sources/upstream
 
 The material comes from seven projects: Education Agent Skills, Agency Agents, Anthropic Skills, Superpowers, REA, Matt Pocock's skills, and Ponytail. These projects do different jobs. Their skills remain distinct modules rather than being flattened into one contradictory prompt. Original content is retained as source material; the universal router does not claim every upstream method is validated or appropriate for every user.
 
+## Constitution and skill creation
+
+[`CONSTITUTION.md`](CONSTITUTION.md) is the project-wide rulebook for role selection, truthfulness, safety, iteration, and learning. It is a strong default—not a claim of perfection. If a flaw is identified, the agent should gather evidence, propose a minimal correction with a regression test, and follow the documented amendment process. Host-level rules and safety limits still take priority.
+
+Use [`skills/skill-creator/SKILL.md`](skills/skill-creator/SKILL.md) to create, test, or refactor skills. It checks for overlap and provenance, tests both when a skill should and should not activate, and keeps new work in draft until approved. The Constitution's amendment history is in [`docs/CONSTITUTION_CHANGELOG.md`](docs/CONSTITUTION_CHANGELOG.md).
+
 ## Use it with Arena Agent Mode
 
 When this repository is available in the workspace, ask the agent naturally—for example, “Use the education skills to help me plan a lesson,” or “Listen first, then help me make a plan.” The agent can search the catalog, read the matching source file, and use the tools exposed in that session. The root [`AGENTS.md`](AGENTS.md) describes this workflow.

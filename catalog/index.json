@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_count": 539,
+  "record_count": 540,
   "records": [
     {
       "id": "agency-agents:academic/academic-anthropologist",
@@ -6160,6 +6160,19 @@
       "category": "personal-support",
       "license": "project license",
       "path": "skills/personal-companion/references/roles/teacher.md",
+      "upstream_path": "",
+      "url": "",
+      "keywords": []
+    },
+    {
+      "id": "local:skill-creator",
+      "name": "Skill Creator",
+      "description": "Create, refactor, review, and test reusable skills under the project Constitution.",
+      "source": "local-project",
+      "kind": "skill",
+      "category": "skill-authoring",
+      "license": "project license",
+      "path": "skills/skill-creator/SKILL.md",
       "upstream_path": "",
       "url": "",
       "keywords": []

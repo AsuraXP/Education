@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -32,7 +34,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(counts["mattpocock-skills"], 39)
         self.assertEqual(counts["ponytail"], 6)
         self.assertEqual(counts["agency-agents"], 284)
-        self.assertEqual(counts["local-project"], 7)
+        self.assertEqual(counts["local-project"], 8)
 
     def test_anthropic_imports_have_their_individual_licence(self) -> None:
         records = [r for r in self.records if r["source"] == "anthropic-skills"]
@@ -63,6 +65,27 @@ class CatalogTests(unittest.TestCase):
         text = scenarios.read_text(encoding="utf-8")
         for expected in ["Correct and retry", "Add reusable skill", "Missing capability"]:
             self.assertIn(expected, text)
+
+    def test_constitution_is_amendable_and_hierarchical(self) -> None:
+        constitution = (ROOT / "CONSTITUTION.md").read_text(encoding="utf-8")
+        self.assertIn("not an untouchable one", constitution)
+        self.assertIn("Host system/developer instructions", constitution)
+        self.assertIn("request approval", constitution)
+        self.assertIn("Article 8", constitution)
+
+    def test_skill_creator_requires_provenance_tests_and_review(self) -> None:
+        creator = ROOT / "skills/skill-creator/SKILL.md"
+        self.assertTrue(creator.is_file())
+        text = creator.read_text(encoding="utf-8")
+        for expected in ["Read the Constitution", "Check source rights", "Test both activation and behavior", "Review and activate safely"]:
+            self.assertIn(expected, text)
+
+    def test_local_skill_creator_ranks_ahead_for_project_authoring(self) -> None:
+        result = subprocess.run(
+            [sys.executable, "scripts/search_catalog.py", "create and test a new skill", "--limit", "1"],
+            cwd=ROOT, check=True, text=True, capture_output=True,
+        )
+        self.assertIn("file: skills/skill-creator/SKILL.md", result.stdout)
 
 
 if __name__ == "__main__":
