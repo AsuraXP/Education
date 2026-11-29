@@ -72,6 +72,15 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("Host system/developer instructions", constitution)
         self.assertIn("request approval", constitution)
         self.assertIn("Article 8", constitution)
+        self.assertIn("Article 9", constitution)
+        self.assertIn("inspired by", constitution)
+
+    def test_style_profile_preserves_creative_and_strict_ste_boundaries(self) -> None:
+        profile = ROOT / "skills/universal-agent/references/STYLE_PROFILE.md"
+        self.assertTrue(profile.is_file())
+        text = profile.read_text(encoding="utf-8").lower()
+        for expected in ["poetry", "song lyrics", "screenplays", "other languages", "not verified as asd-ste100 compliant"]:
+            self.assertIn(expected, text)
 
     def test_skill_creator_requires_provenance_tests_and_review(self) -> None:
         creator = ROOT / "skills/skill-creator/SKILL.md"

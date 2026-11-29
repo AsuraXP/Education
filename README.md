@@ -14,7 +14,7 @@ The material comes from seven projects: Education Agent Skills, Agency Agents, A
 
 [`CONSTITUTION.md`](CONSTITUTION.md) is the project-wide rulebook for role selection, truthfulness, safety, iteration, and learning. It is a strong default—not a claim of perfection. If a flaw is identified, the agent should gather evidence, propose a minimal correction with a regression test, and follow the documented amendment process. Host-level rules and safety limits still take priority.
 
-Use [`skills/skill-creator/SKILL.md`](skills/skill-creator/SKILL.md) to create, test, or refactor skills. It checks for overlap and provenance, tests both when a skill should and should not activate, and keeps new work in draft until approved. The Constitution's amendment history is in [`docs/CONSTITUTION_CHANGELOG.md`](docs/CONSTITUTION_CHANGELOG.md).
+Use [`skills/skill-creator/SKILL.md`](skills/skill-creator/SKILL.md) to create, test, or refactor skills. It checks for overlap and provenance, tests both when a skill should and should not activate, and keeps new work in draft until approved. The Constitution also sets an **ASD-STE100-inspired clarity default** for factual, instructional, and learning content, with exceptions for creative work, natural conversation, and other languages. It does not claim strict STE compliance; ASD-STE100 is a controlled standard for technical documentation ([official site](https://www.asd-ste100.org/)). The Constitution's amendment history is in [`docs/CONSTITUTION_CHANGELOG.md`](docs/CONSTITUTION_CHANGELOG.md).
 
 ## Use it with Arena Agent Mode
 
