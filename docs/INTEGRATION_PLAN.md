@@ -37,6 +37,7 @@ The initial source import was completed from the pinned revisions recorded in [`
 - [x] Generate a searchable catalog and local search command.
 - [x] Add repository-level agent-use guidance that tells an agent how to route and protects against persona impersonation/tool overclaims.
 - [x] Add an iterative understand/act/check/correct loop and a guarded, user-approved skill-growth process.
+- [x] Add a project Constitution with a versioned amendment path and a Skill Creator workflow beneath it.
 - [x] Add catalog tests and manual agent-behavior acceptance scenarios.
 - [ ] Run the scenarios on an actual skill-enabled host and produce host-specific install/export adapters.
 
