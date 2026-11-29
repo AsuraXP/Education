@@ -18,7 +18,7 @@ Use [`skills/skill-creator/SKILL.md`](skills/skill-creator/SKILL.md) to create, 
 
 ## Use it with Arena Agent Mode
 
-When this repository is available in the workspace, ask the agent naturally—for example, “Use the education skills to help me plan a lesson,” or “Listen first, then help me make a plan.” The agent can search the catalog, read the matching source file, and use the tools exposed in that session. The root [`AGENTS.md`](AGENTS.md) describes this workflow.
+When this repository is available in the workspace, ask the agent naturally—for example, “Use the education skills to help me plan a lesson,” or “Listen first, then help me make a plan.” The agent can search the catalog, read the matching source file, and use the tools exposed in that session. The root [`AGENTS.md`](AGENTS.md) describes this workflow. See [`INSTALL.md`](INSTALL.md) for workspace setup and release-bundle instructions.
 
 To find modules directly:
 
