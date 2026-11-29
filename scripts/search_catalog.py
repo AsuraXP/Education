@@ -34,6 +34,10 @@ def main() -> int:
             item.get("source", ""), " ".join(item.get("keywords", [])),
         ]).casefold()
         score = sum(4 if term in item.get("name", "").casefold() else 2 if term in haystack else 0 for term in terms)
+        # Prefer project-authored governance and workflows over imported examples
+        # when relevance is otherwise similar; source-specific matches still win.
+        if score and item.get("source") == "local-project":
+            score += 3
         if score:
             results.append((score, item))
     results.sort(key=lambda pair: (-pair[0], pair[1]["source"], pair[1]["name"].casefold()))

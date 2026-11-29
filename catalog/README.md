@@ -7,7 +7,7 @@ Search the local library with `python3 scripts/search_catalog.py <words>`. The c
 - **agency-agents:** 284
 - **anthropic-skills:** 18
 - **education-agent-skills:** 165
-- **local-project:** 7
+- **local-project:** 8
 - **mattpocock-skills:** 39
 - **ponytail:** 6
 - **rea:** 5

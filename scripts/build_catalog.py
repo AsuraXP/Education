@@ -134,6 +134,16 @@ def main() -> None:
             "license": "project license", "path": local_skill.relative_to(ROOT).as_posix(),
             "upstream_path": "", "url": "", "keywords": [],
         })
+    creator = ROOT / "skills" / "skill-creator" / "SKILL.md"
+    if creator.exists():
+        records.append({
+            "id": "local:skill-creator", "name": "Skill Creator",
+            "description": "Create, refactor, review, and test reusable skills under the project Constitution.",
+            "source": "local-project", "kind": "skill", "category": "skill-authoring",
+            "license": "project license", "path": creator.relative_to(ROOT).as_posix(),
+            "upstream_path": "", "url": "", "keywords": [],
+        })
+
     personal = ROOT / "skills" / "personal-companion"
     local_modules = [
         ("SKILL.md", "Personal companion", "Routes between companion, mentor, teacher, caregiver-guide, and planner modes."),
