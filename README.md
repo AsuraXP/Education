@@ -2,7 +2,7 @@
 
 This repository is a **single, searchable skill library** intended to let an agent choose useful teaching, learning, companionship, caregiver, planning, business, creative, and software-work modules from one workspace.
 
-The entry point is [`skills/universal-agent/SKILL.md`](skills/universal-agent/SKILL.md). The agent should infer the user's task, search the local catalog, read only the best-matching source skill or role, and then respond using the tools that are actually available in its host. The personal-support starter is in [`skills/personal-companion/`](skills/personal-companion/).
+The entry point is [`skills/universal-agent/SKILL.md`](skills/universal-agent/SKILL.md). For each request, the agent selects a primary role, searches the local catalog, reads the best-matching source skill(s), works toward the user's requested outcome, checks the result, and corrects detected errors before responding. The personal-support starter is in [`skills/personal-companion/`](skills/personal-companion/).
 
 ## What is integrated
 
@@ -21,7 +21,7 @@ python3 scripts/search_catalog.py "Year 9 science lesson plan"
 python3 scripts/search_catalog.py "code review" --source mattpocock-skills
 ```
 
-The output names the file to read. The source skill itself is guidance; it does not grant the host new browser, filesystem, connector, or execution capabilities.
+The output names the file to read. The source skill itself is guidance; it does not grant the host new browser, filesystem, connector, or execution capabilities. Feedback is applied immediately in the current conversation. Across sessions, learning is possible only if the host supplies memory or the user approves a change to this repository; the model does not retrain its own weights. Proposed reusable skills are kept separate from upstream files and require review before becoming active. See [`skills/universal-agent/references/SKILL_GROWTH.md`](skills/universal-agent/references/SKILL_GROWTH.md).
 
 ## Use it in another agent
 

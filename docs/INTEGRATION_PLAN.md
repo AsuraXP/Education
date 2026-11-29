@@ -36,8 +36,9 @@ The initial source import was completed from the pinned revisions recorded in [`
 - [x] Record pinned upstream revisions and licence scope.
 - [x] Generate a searchable catalog and local search command.
 - [x] Add repository-level agent-use guidance that tells an agent how to route and protects against persona impersonation/tool overclaims.
-- [ ] Add automated checks for catalog completeness, source hashes/licence notices, and portable skill format.
-- [ ] Test the workflow on an actual skill-enabled host and produce host-specific install/export adapters.
+- [x] Add an iterative understand/act/check/correct loop and a guarded, user-approved skill-growth process.
+- [x] Add catalog tests and manual agent-behavior acceptance scenarios.
+- [ ] Run the scenarios on an actual skill-enabled host and produce host-specific install/export adapters.
 
 ## Important interpretation
 

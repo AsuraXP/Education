@@ -48,6 +48,22 @@ class CatalogTests(unittest.TestCase):
         for source in manifest["sources"]:
             self.assertRegex(source["commit"], r"^[0-9a-f]{40}$")
 
+    def test_router_has_iteration_and_guarded_growth_guidance(self) -> None:
+        router = (ROOT / "skills/universal-agent/SKILL.md").read_text(encoding="utf-8")
+        growth = (ROOT / "skills/universal-agent/references/SKILL_GROWTH.md").read_text(encoding="utf-8")
+        self.assertIn("select one primary role", router)
+        self.assertIn("Iterative work loop", router)
+        self.assertIn("Correct:", router)
+        self.assertIn("ask the user before", growth.lower())
+        self.assertIn("never silently", growth.lower())
+
+    def test_behavior_scenarios_are_documented(self) -> None:
+        scenarios = ROOT / "tests/agent-scenarios.md"
+        self.assertTrue(scenarios.is_file())
+        text = scenarios.read_text(encoding="utf-8")
+        for expected in ["Correct and retry", "Add reusable skill", "Missing capability"]:
+            self.assertIn(expected, text)
+
 
 if __name__ == "__main__":
     unittest.main()
