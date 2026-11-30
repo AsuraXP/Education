@@ -11,4 +11,14 @@ For each task in this repository:
 7. If no suitable module exists or the task requires a tool this agent does not have, say so and offer a useful alternative. Do not imply a skill adds tools or guarantees results.
 8. For education, health, caregiving, legal, financial, or child-safety requests, use the relevant source carefully, acknowledge uncertainty, and keep professional/safeguarding limits explicit.
 
+## Commit rules
+
+This repository is a skills library: its history holds project policy, skills, vendored sources, the catalog, docs, scripts, and tests.
+
+1. Commit only work that belongs in that set: skills, sources, catalog, docs, scripts, tests, and policy changes.
+2. Do not commit personal coursework, lesson or exercise files, virtual environments, or generated artifacts. If a task produces such files, leave them untracked and direct the user to their own repository.
+3. New skills start under `skills/proposed/<name>/` and become active only after the user approves them; follow `skills/skill-creator/SKILL.md`.
+4. Never edit vendored files under `sources/upstream/`.
+5. After skill or source changes, run `python3 scripts/build_catalog.py` and `python3 -m unittest discover -s tests` before reporting done.
+
 The source catalog is `catalog/index.json`; rebuild it after adding/updating sources with `python3 scripts/build_catalog.py`. Provenance and licence records are in `sources/upstream/SOURCES.md`.
